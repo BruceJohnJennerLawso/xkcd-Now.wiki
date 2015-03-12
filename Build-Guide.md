@@ -11,12 +11,16 @@ Then run the bash scripts located in the project folder,
 
 `./compile`
 `./link`
+`./drop`
 
-If all goes well, you should have a working executable named xkcd-Now located in the current directory. You can run the program with,
+which will query you for root access in order to copy the executable to /usr/bin in order to make it executable. The assets are stored under /usr/share/xkcd_now/Data.
 
-`./xkcd-Now`
 
-and if You really like the program, you can make it executable anywhere by copying the executable and the Data folder to /usr/bin (will require root access to do this however).
+
+If all goes well, you can run the program by opening the terminal and typing:
+
+`xkcd-Now`
+
 
 ##Windows##
 
